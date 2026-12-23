@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-23T07:16:26.288224+00:00",
+  "channel": "public",
+  "app": {
+    "version_name": "3.2.5",
+    "version_code": 325,
+    "filename": "smart_study_v3.2.5_tablet.apk",
+    "apk_url": "https://github.com/jiangzhang0123-prog/smart-study-releases/releases/download/v3.2.5/smart_study_v3.2.5_tablet.apk",
+    "apk_sha256": "5b6c365e17c23afae48c98142032bf6f2080e005aaf289d6b0954b6c21d15d32",
+    "size_bytes": 80260484,
+    "release_notes": "V3.2.5：升级为非对称 Ed25519 公私钥离线授权体系（客户端仅含验签公钥）；内置外部免费大模型预设、一键测试连接、单题 AI 追问及平板端防跨域；含 614 题公式与缺失配图覆写修复包。",
+    "released_at": "2026-12-23T07:16:26.149536+00:00"
+  },
+  "packs": [
+    {
+      "pack_id": "patch_20261222_math_tif_614",
+      "name": "20261222 公式与缺失配图覆写修复包（614题）",
+      "version": "1.0.0",
+      "description": "原地覆写修复 614 道 2021-2025 真题：还原 MathType 行内/表格/答案/解析公式、清除 405 张脱离题干的模糊碎图、补齐 128 张缺失 .TIF 高清配图，100% 保留学生历史作答与错题记录。",
+      "filename": "pack_patch_20261222_math_tif_614.zip",
+      "url": "https://github.com/jiangzhang0123-prog/smart-study-releases/releases/download/v3.2.5/pack_patch_20261222_math_tif_614.zip",
+      "sha256": "2e2960e2a130c6b079136972e22e73bc81c9939e9f173ea2b615a026d471b348",
+      "size_bytes": 44555219,
+      "question_count": 614,
+      "image_count": 716,
+      "created_at": "2026-12-22T06:09:48.702583+00:00",
+      "mode": "patch",
+      "allow_overwrite": true
+    },
+    {
+      "pack_id": "2026年1月长沙八上期末联考真题包_13套生-地-物_20261222_102604",
+      "name": "2026年1月长沙八上期末联考真题包（13套生-地-物）",
+      "version": "1.0",
+      "description": "包含长沙八上期末试卷及答案（生物5套、物理5套、地理3套，共13套366题及全部高清裁切配图）",
+      "filename": "pack_2026_1__13_-_-__20261222_102604.zip",
+      "url": "https://github.com/jiangzhang0123-prog/smart-study-releases/releases/download/v3.2.5/pack_2026_1__13_-_-__20261222_102604.zip",
+      "sha256": "579efe7b6b90a908cec1f2277d8276989fc0f2f196a440f461a9c55b74bc5f12",
+      "size_bytes": 18611156,
+      "question_count": 366,
+      "image_count": 243,
+      "created_at": "2026-12-22T02:26:04.705247+00:00"
+    }
+  ]
+}
